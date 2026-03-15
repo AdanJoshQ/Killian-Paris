@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KILIAN PARIS — Luxury Fragrance House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-left">
+      <a href="#" class="nav-link">Collections</a>
+      <a href="#" class="nav-link">Our Story</a>
+    </div>
+    <a href="#hero" class="nav-logo">
+      <span class="logo-kilian">KILIAN</span>
+      <span class="logo-paris">PARIS</span>
+    </a>
+    <div class="nav-right">
+      <a href="#" class="nav-link">Sustainability</a>
+      <a href="#" class="nav-link cart-link">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. Paris, 2007</p>
+      <h1 class="hero-title">
+        <span class="line-wrap"><em>Don't</em></span>
+        <span class="line-wrap">Be Shy.</span>
+      </h1>
+      <p class="hero-sub">Luxury fragrance born from the cellars of Cognac,<br>crafted for those who dare to desire.</p>
+      <div class="hero-cta">
+        <a href="#collections" class="btn btn-primary">Explore Collections</a>
+        <a href="#story" class="btn btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-bottle">
+      <div class="bottle-wrapper">
+        <div class="bottle-glow"></div>
+        <svg class="bottle-svg" viewBox="0 0 180 340" xmlns="http://www.w3.org/2000/svg">
+          <!-- Cap -->
+          <rect x="74" y="10" width="32" height="40" rx="4" fill="url(#capGrad)" />
+          <rect x="78" y="6" width="24" height="8" rx="2" fill="#c9a96e" />
+          <!-- Neck -->
+          <rect x="80" y="50" width="20" height="30" rx="2" fill="url(#neckGrad)" />
+          <!-- Shoulders -->
+          <path d="M 60 80 Q 55 100 52 120 L 128 120 Q 125 100 120 80 Z" fill="url(#bodyGrad)" />
+          <!-- Body -->
+          <rect x="52" y="118" width="76" height="170" rx="3" fill="url(#bodyGrad)" />
+          <!-- Base -->
+          <rect x="48" y="286" width="84" height="12" rx="2" fill="url(#baseGrad)" />
+          <!-- Label -->
+          <rect x="60" y="150" width="60" height="90" rx="1" fill="rgba(0,0,0,0.35)" />
+          <text x="90" y="182" text-anchor="middle" font-family="Cinzel" font-size="7" fill="#c9a96e" letter-spacing="2">KILIAN</text>
+          <text x="90" y="194" text-anchor="middle" font-family="Cinzel" font-size="4.5" fill="#c9a96e" letter-spacing="1.5">PARIS</text>
+          <line x1="68" y1="200" x2="112" y2="200" stroke="#c9a96e" stroke-width="0.5" opacity="0.6"/>
+          <text x="90" y="215" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="8" fill="#e8d5a3">Love, Don't</text>
+          <text x="90" y="227" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="8" fill="#e8d5a3">Be Shy</text>
+          <text x="90" y="242" text-anchor="middle" font-family="Cinzel" font-size="4" fill="#c9a96e" letter-spacing="1" opacity="0.8">EAU DE PARFUM</text>
+          <!-- Glass shine -->
+          <rect x="54" y="85" width="8" height="200" rx="4" fill="url(#shineGrad)" opacity="0.25" />
+          <!-- Defs -->
+          <defs>
+            <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#8a6d3b"/>
+              <stop offset="40%" stop-color="#c9a96e"/>
+              <stop offset="100%" stop-color="#7a5c2a"/>
+            </linearGradient>
+            <linearGradient id="neckGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#7a7060"/>
+              <stop offset="50%" stop-color="#b0a890"/>
+              <stop offset="100%" stop-color="#6a6050"/>
+            </linearGradient>
+            <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2a2218"/>
+              <stop offset="30%" stop-color="#3d3020"/>
+              <stop offset="70%" stop-color="#2a2218"/>
+              <stop offset="100%" stop-color="#1a1408"/>
+            </linearGradient>
+            <linearGradient id="baseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#8a6d3b"/>
+              <stop offset="50%" stop-color="#c9a96e"/>
+              <stop offset="100%" stop-color="#7a5c2a"/>
+            </linearGradient>
+            <linearGradient id="shineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="white" stop-opacity="0"/>
+              <stop offset="50%" stop-color="white" stop-opacity="1"/>
+              <stop offset="100%" stop-color="white" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="bottle-shadow"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Love, Don't Be Shy</span><span class="sep">✦</span>
+      <span>Angels' Share</span><span class="sep">✦</span>
+      <span>Black Phantom</span><span class="sep">✦</span>
+      <span>Good Girl Gone Bad</span><span class="sep">✦</span>
+      <span>Straight To Heaven</span><span class="sep">✦</span>
+      <span>Intoxicated</span><span class="sep">✦</span>
+      <span>Rolling In Love</span><span class="sep">✦</span>
+      <span>Moonlight In Heaven</span><span class="sep">✦</span>
+      <span>Love, Don't Be Shy</span><span class="sep">✦</span>
+      <span>Angels' Share</span><span class="sep">✦</span>
+      <span>Black Phantom</span><span class="sep">✦</span>
+      <span>Good Girl Gone Bad</span><span class="sep">✦</span>
+      <span>Straight To Heaven</span><span class="sep">✦</span>
+      <span>Intoxicated</span><span class="sep">✦</span>
+      <span>Rolling In Love</span><span class="sep">✦</span>
+      <span>Moonlight In Heaven</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- COLLECTIONS -->
+  <section class="collections" id="collections">
+    <div class="section-header">
+      <p class="section-eyebrow">The Olfactory Families</p>
+      <h2 class="section-title">Our Collections</h2>
+      <p class="section-desc">Each fragrance belongs to a world — a mood, a memory, a desire. Discover yours.</p>
+    </div>
+
+    <div class="collections-grid">
+
+      <div class="collection-card card-featured" data-collection="narcotics">
+        <div class="card-bg" style="--hue: 30deg;"></div>
+        <div class="card-orb"></div>
+        <div class="card-content">
+          <p class="card-family">The Narcotics</p>
+          <h3 class="card-name">Love, Don't Be Shy</h3>
+          <p class="card-notes">Orange Blossom · Neroli · Marshmallow · Vanilla</p>
+          <p class="card-desc">Warm, sweet, and impossibly addictive. The scent that made Kilian Paris a legend — worn by Beyoncé, Rihanna, and the daring.</p>
+          <div class="card-footer">
+            <span class="card-price">$335</span>
+            <button class="btn-add" onclick="addToCart('Love, Don\'t Be Shy', 335)">Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-bottle-mini">
+          <div class="mini-bottle warm"></div>
+        </div>
+      </div>
+
+      <div class="collection-card" data-collection="liquors">
+        <div class="card-bg" style="--hue: 15deg;"></div>
+        <div class="card-content">
+          <p class="card-family">The Liquors</p>
+          <h3 class="card-name">Angels' Share</h3>
+          <p class="card-notes">Cognac · Cinnamon · Oak · Tonka Bean</p>
+          <p class="card-desc">Inspired by aged cognac barrels. Rich, spicy, boozy — the smell of desire evaporating into golden air.</p>
+          <div class="card-footer">
+            <span class="card-price">$310</span>
+            <button class="btn-add" onclick="addToCart('Angels\' Share', 310)">Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-bottle-mini">
+          <div class="mini-bottle amber"></div>
+        </div>
+      </div>
+
+      <div class="collection-card" data-collection="narcotics">
+        <div class="card-bg" style="--hue: 280deg;"></div>
+        <div class="card-content">
+          <p class="card-family">The Narcotics</p>
+          <h3 class="card-name">Black Phantom</h3>
+          <p class="card-notes">Rum · Coffee · Dark Caramel · Sandalwood</p>
+          <p class="card-desc">A sinister seduction. Dark caramel meets bitter coffee in a fragrance that haunts long after midnight.</p>
+          <div class="card-footer">
+            <span class="card-price">$320</span>
+            <button class="btn-add" onclick="addToCart('Black Phantom', 320)">Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-bottle-mini">
+          <div class="mini-bottle dark"></div>
+        </div>
+      </div>
+
+      <div class="collection-card" data-collection="fresh">
+        <div class="card-bg" style="--hue: 200deg;"></div>
+        <div class="card-content">
+          <p class="card-family">The Fresh</p>
+          <h3 class="card-name">Moonlight in Heaven</h3>
+          <p class="card-notes">Grapefruit · Coconut · Neroli · Musk</p>
+          <p class="card-desc">Crisp and luminous. Like a tropical breeze under a full moon — effortlessly sensual and clean.</p>
+          <div class="card-footer">
+            <span class="card-price">$295</span>
+            <button class="btn-add" onclick="addToCart('Moonlight in Heaven', 295)">Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-bottle-mini">
+          <div class="mini-bottle blue"></div>
+        </div>
+      </div>
+
+      <div class="collection-card" data-collection="narcotics">
+        <div class="card-bg" style="--hue: 340deg;"></div>
+        <div class="card-content">
+          <p class="card-family">The Narcotics</p>
+          <h3 class="card-name">Good Girl Gone Bad</h3>
+          <p class="card-notes">Rose · Jasmine · Tuberose · White Musk</p>
+          <p class="card-desc">A floral riot of contrasts. Innocent roses turned intoxicating by dark musk — irresistible and unapologetic.</p>
+          <div class="card-footer">
+            <span class="card-price">$305</span>
+            <button class="btn-add" onclick="addToCart('Good Girl Gone Bad', 305)">Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-bottle-mini">
+          <div class="mini-bottle rose"></div>
+        </div>
+      </div>
+
+      <div class="collection-card" data-collection="smokes">
+        <div class="card-bg" style="--hue: 50deg;"></div>
+        <div class="card-content">
+          <p class="card-family">The Smokes</p>
+          <h3 class="card-name">Straight To Heaven</h3>
+          <p class="card-notes">Rum · Jasmine · Patchouli · Vetiver</p>
+          <p class="card-desc">Bold, smoky, and transgressive. A masculine icon that smells like the finest suit and sinful intentions.</p>
+          <div class="card-footer">
+            <span class="card-price">$325</span>
+            <button class="btn-add" onclick="addToCart('Straight To Heaven', 325)">Add to Cart</button>
+          </div>
+        </div>
+        <div class="card-bottle-mini">
+          <div class="mini-bottle smoke"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="collections-cta">
+      <a href="#" class="btn btn-outline">View All 34+ Fragrances</a>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="story-visual">
+      <div class="story-image-block">
+        <div class="story-img-bg"></div>
+        <div class="story-quote-block">
+          <p class="story-quote">"True luxury lasts forever — and is passed from generation to generation."</p>
+          <p class="story-quote-attr">— Kilian Hennessy</p>
+        </div>
+      </div>
+    </div>
+    <div class="story-text">
+      <p class="section-eyebrow">The House of Kilian</p>
+      <h2 class="section-title">Born from Cognac.<br>Refined in Paris.</h2>
+      <p class="story-body">Kilian Hennessy, grandson of the founder of LVMH, grew up in the ancient cognac cellars of his family in southwest France. The evaporation from those oak barrels — sugar, alcohol, wood — became what perfumers call the <em>Angels' Share</em>. It became his obsession.</p>
+      <p class="story-body">Trained under master perfumer Jacques Cavallier, Kilian launched his eponymous house in 2007 with a radical vision: to return perfumery to its pedestal. No compromises. No mass appeal. Only the rarest raw materials, the boldest compositions, and an unwavering commitment to artistry.</p>
+      <p class="story-body">Every bottle is refillable. Every scent is unisex. Every fragrance is a story.</p>
+      <div class="story-stats">
+        <div class="stat">
+          <span class="stat-num">2007</span>
+          <span class="stat-label">Founded in Paris</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">34+</span>
+          <span class="stat-label">Iconic Fragrances</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Refillable Bottles</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="philosophy">
+    <div class="philosophy-inner">
+      <p class="section-eyebrow center">The Kilian Ethos</p>
+      <h2 class="section-title center philosophy-title">Three Pillars of<br><em>Eternal Luxury</em></h2>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="#c9a96e" stroke-width="1"/>
+              <path d="M 24 8 C 18 14 12 18 12 24 C 12 30 17 34 24 34 C 31 34 36 30 36 24 C 36 18 30 14 24 8 Z" stroke="#c9a96e" stroke-width="1" fill="none"/>
+              <circle cx="24" cy="24" r="3" fill="#c9a96e" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Artisanal Perfumery</h3>
+          <p class="pillar-desc">Every composition is built around a concept or emotion, working alongside the world's greatest noses. Only the rarest, rawest ingredients — never compromised.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="#c9a96e" stroke-width="1"/>
+              <path d="M 16 32 L 24 12 L 32 32" stroke="#c9a96e" stroke-width="1"/>
+              <line x1="18" y1="26" x2="30" y2="26" stroke="#c9a96e" stroke-width="1"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Eco-Luxury</h3>
+          <p class="pillar-desc">All Kilian bottles are refillable — a commitment made on day one. FSC-certified paper, minimal waste, enduring design. Luxury that respects the earth.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="20" stroke="#c9a96e" stroke-width="1"/>
+              <path d="M 14 28 Q 24 16 34 28" stroke="#c9a96e" stroke-width="1" fill="none"/>
+              <circle cx="14" cy="28" r="2" fill="#c9a96e" opacity="0.7"/>
+              <circle cx="34" cy="28" r="2" fill="#c9a96e" opacity="0.7"/>
+            </svg>
+          </div>
+          <h3 class="pillar-title">Genderless Scent</h3>
+          <p class="pillar-desc">Nature has no gender. Neither do Kilian fragrances. Every scent is crafted to be worn by anyone — chosen only by the emotion felt on the skin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BESTSELLERS / DISCOVERY -->
+  <section class="discovery">
+    <div class="discovery-inner">
+      <div class="discovery-text">
+        <p class="section-eyebrow">The Discovery Experience</p>
+        <h2 class="section-title">Begin Your<br>Olfactory Journey</h2>
+        <p class="discovery-body">New to Kilian? Our curated Discovery Set presents eight of our most iconic scents in exquisite vials — the perfect introduction to the world's most seductive fragrance house.</p>
+        <ul class="discovery-list">
+          <li>8 iconic fragrances</li>
+          <li>Luxurious presentation case</li>
+          <li>Complimentary engraving</li>
+          <li>Free express shipping</li>
+        </ul>
+        <button class="btn btn-primary" onclick="addToCart('Discovery Set', 195)">Shop Discovery Set — $195</button>
+      </div>
+      <div class="discovery-visual">
+        <div class="discovery-ring ring-outer"></div>
+        <div class="discovery-ring ring-mid"></div>
+        <div class="discovery-ring ring-inner"></div>
+        <div class="discovery-bottles">
+          <div class="d-bottle b1"><div class="db-liquid warm"></div></div>
+          <div class="d-bottle b2"><div class="db-liquid amber"></div></div>
+          <div class="d-bottle b3"><div class="db-liquid dark"></div></div>
+          <div class="d-bottle b4"><div class="db-liquid blue"></div></div>
+          <div class="d-bottle b5"><div class="db-liquid rose"></div></div>
+          <div class="d-bottle b6"><div class="db-liquid smoke"></div></div>
+          <div class="d-bottle b7"><div class="db-liquid warm"></div></div>
+          <div class="d-bottle b8"><div class="db-liquid amber"></div></div>
+        </div>
+        <p class="discovery-center-text">8 Scents</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <p class="section-eyebrow">The Devotees</p>
+      <h2 class="section-title">Worn by the Daring</h2>
+    </div>
+    <div class="testimonials-track">
+      <div class="testimonial-card">
+        <p class="t-quote">"Love, Don't Be Shy is my everything. It's warm, it's soft, it's addictive. I get compliments every single time."</p>
+        <p class="t-author">— Isabelle M., Paris</p>
+        <div class="t-stars">★★★★★</div>
+      </div>
+      <div class="testimonial-card">
+        <p class="t-quote">"Angels' Share smells like a warm cognac evening in winter. Nothing else compares. Worth every cent."</p>
+        <p class="t-author">— Marco R., Milan</p>
+        <div class="t-stars">★★★★★</div>
+      </div>
+      <div class="testimonial-card">
+        <p class="t-quote">"Black Phantom is pure danger in a bottle. Dark, complex, and deeply sensual. My signature forever."</p>
+        <p class="t-author">— Sofia K., New York</p>
+        <div class="t-stars">★★★★★</div>
+      </div>
+      <div class="testimonial-card">
+        <p class="t-quote">"The refillable bottle is such a statement — a true luxury object you keep for life. Kilian gets it right."</p>
+        <p class="t-author">— Jean-Pierre L., Geneva</p>
+        <div class="t-stars">★★★★★</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <p class="section-eyebrow">Join the House</p>
+      <h2 class="section-title">Enter the World<br>of <em>KILIAN PARIS</em></h2>
+      <p class="newsletter-sub">Be first to discover new fragrances, exclusive editions, and invitations to private events.</p>
+      <div class="newsletter-form">
+        <input type="email" class="newsletter-input" placeholder="Your email address" id="emailInput" />
+        <button class="btn btn-primary newsletter-btn" onclick="handleNewsletter()">Subscribe</button>
+      </div>
+      <p class="newsletter-legal">By subscribing you agree to receive occasional correspondence from KILIAN PARIS. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span>KILIAN</span>
+          <span class="footer-logo-paris">PARIS</span>
+        </div>
+        <p class="footer-tagline">Luxury Fragrance House<br>Founded 2007</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Pinterest">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" width="18" height="18"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.852 0 1.265.64 1.265 1.408 0 .858-.546 2.14-.828 3.33-.236.995.499 1.806 1.476 1.806 1.77 0 3.133-1.866 3.133-4.562 0-2.386-1.715-4.055-4.163-4.055-2.836 0-4.5 2.127-4.5 4.326 0 .856.33 1.773.741 2.274a.3.3 0 01.069.286c-.076.314-.245.995-.278 1.134-.044.183-.147.222-.339.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.966-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.53V6.79a4.85 4.85 0 01-1.02-.1z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <a href="#">The Narcotics</a>
+          <a href="#">The Liquors</a>
+          <a href="#">The Fresh</a>
+          <a href="#">The Smokes</a>
+          <a href="#">The Cellars</a>
+        </div>
+        <div class="footer-col">
+          <h4>The House</h4>
+          <a href="#">Our Story</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Refill Program</a>
+          <a href="#">Boutiques</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#">Gift Wrapping</a>
+          <a href="#">Engraving</a>
+          <a href="#">Discovery Sets</a>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 KILIAN PARIS. All rights reserved. Concept website — not an official Kilian Paris property.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Selection</h3>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your cart is empty.<br><em>Discover a fragrance.</em></p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="btn btn-primary full-width" onclick="checkout()">Proceed to Checkout</button>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
